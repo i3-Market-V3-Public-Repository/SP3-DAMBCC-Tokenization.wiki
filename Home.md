@@ -16,7 +16,6 @@ As a Data Consumer I want to purchase crypto tokens from a Data Marketplace so t
 * **Name** : Withdraw crypto tokens (Exchange out)
 
     **Description** : As a Data Provider/Data Owner I want to receive fiat currency from a Data Marketplace so that I can monetize the crypto tokens received for providing my data.
-
 As a Data Consumer I want to receive fiat currency from a Data Marketplace so that I can monetize my crypto tokens if I leave the I3-Market Network.
 
 * **Name** : Clearing
